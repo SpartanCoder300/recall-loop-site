@@ -5,12 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Recall Loop support and privacy information from MysticByte.">
   <title>Recall Loop | MysticByte</title>
+  <link rel="icon" href="./assets/app-icon-light.png">
+  <link rel="apple-touch-icon" href="./assets/app-icon-light.png">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="shell">
     <nav aria-label="Primary navigation">
-      <a class="brand" href="./">Recall Loop</a>
+      <a class="brand" href="./">
+        <picture>
+          <source srcset="./assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="./assets/app-icon-light.png" alt="">
+        </picture>
+        <span>Recall Loop</span>
+      </a>
       <div class="nav-links">
         <a href="./support/">Support</a>
         <a href="./privacy/">Privacy</a>
@@ -18,6 +26,10 @@
     </nav>
     <main>
       <section class="hero">
+        <picture>
+          <source srcset="./assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="hero-icon" src="./assets/app-icon-light.png" alt="Recall Loop app icon">
+        </picture>
         <p class="eyebrow">A MysticByte app</p>
         <h1>Remember what matters.</h1>
         <p class="lede">Recall Loop turns the ideas you capture into focused daily recall sessions, with private on-device intelligence when you want a hand.</p>
